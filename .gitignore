@@ -1,0 +1,42 @@
+# OS files
+Thumbs.db
+.DS_Store
+
+# IDE/editor
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# PHP / dependency dirs
+/vendor/
+node_modules/
+
+# Environment / sensitive
+.env
+.env.*
+config.php
+db.php
+
+# Logs, caches, build artifacts
+*.log
+logs/
+cache/
+storage/
+
+# Database dumps and backups
+*.sql
+ecommerceweb1.sql
+DATABASE FILE/
+
+# Uploads / runtime files
+uploads/
+assets/uploads/
+payment/
+
+# Archives
+*.zip
+*.tar.gz
+
+# Misc
+composer.phar
